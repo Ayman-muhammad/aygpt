@@ -1,0 +1,2 @@
+# aygpt
+ai model
